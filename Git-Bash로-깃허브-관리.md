@@ -11,7 +11,7 @@
 - `cd ..` : 상위 파일로 이동
 - 프로젝트 파일 경로를 확인한다.
 ![처음 경로](https://user-images.githubusercontent.com/62224851/105315587-e1a04880-5c02-11eb-8fbb-8b87c02a0744.png)
-- Git Bash로 프로젝트 경로까지 들어온다.
+- Git Bash로 프로젝트 경로까지 들어온다.      
 ![마스터까지](https://user-images.githubusercontent.com/62224851/105315625-f4b31880-5c02-11eb-81a6-51f4a05cb2f9.png)
 
 ### 브랜치 생성하기
@@ -26,15 +26,15 @@
 
 3. 작업 시작!
 
-+. 브랜치 확인
-`git branch`
-
++. 현재 존재하는 브랜치 확인
+`git branch`       
 ![dev](https://user-images.githubusercontent.com/62224851/105316275-fe894b80-5c03-11eb-986d-3236ff76f4e7.png)
 
 
 ### 작업(커밋) 단위 쪼개기
 1. 일부 작업이 완료되면(ex. 가게 정보 post API 설계) add  
-`git add .`
+- `git add .`
+- `.` 은 모든 파일을 의미한다.
 
 2. 커밋하기  
 `git commit -m '[커밋 메세지]'`
@@ -45,10 +45,6 @@
   3-2. push  
   `git push`
 
-### Pull Request
-1. push하면 리모트(깃허브) 저장소에 new pull request 알림이 뜸 -> 클릭
-
-2. 작업 내용 작성
 
 ### Pull
 1. 로컬에서 dev 브랜치로 이동 (없으면 생성(`git branch dev`) 후 이동)  
