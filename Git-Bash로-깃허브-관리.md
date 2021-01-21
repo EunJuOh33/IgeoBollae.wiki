@@ -26,7 +26,7 @@
 
 3. 작업 시작!
 
-+. 현재 존재하는 브랜치 확인
+4. 현재 존재하는 브랜치 확인
 `git branch`       
 ![dev](https://user-images.githubusercontent.com/62224851/105316275-fe894b80-5c03-11eb-986d-3236ff76f4e7.png)
 
