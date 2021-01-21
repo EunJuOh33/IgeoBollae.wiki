@@ -31,7 +31,7 @@ primary key (bno);
 ```
 - PK 이름(pk_board)은 중요하게 사용되므로 의미를 구분할 수 있게 생성해 주는 것이 좋다.
 
-## 더미 데이터 추가
+### 더미 데이터 추가
 ```sql
 /* 더미 데이터 추가 */
 insert into tbl_board (bno, title, content, writer)
