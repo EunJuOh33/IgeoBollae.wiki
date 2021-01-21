@@ -7,8 +7,10 @@
 - 이클립스와 깃허브를 연동하는 방법은 예전에 ['여기'](https://special-o.tistory.com/5) 정리해두었다ㅎㅎ
 
 ### 프로젝트 디렉토리로 이동  
-  
-`cd BoongHota`
+- `cd [경로명]` : 이동 명령어  
+- `cd ..` : 상위 파일로 이동
+- ![처음 경로](https://user-images.githubusercontent.com/62224851/105315587-e1a04880-5c02-11eb-8fbb-8b87c02a0744.png)
+- ![마스터까지](https://user-images.githubusercontent.com/62224851/105315625-f4b31880-5c02-11eb-81a6-51f4a05cb2f9.png)
 
 ### 브랜치 생성하기
 1. 브랜치 생성  
@@ -37,10 +39,6 @@
 
 2. 작업 내용 작성
 
-3. 나머지 두 사람이 코드 리뷰를 하고 approve 혹은 reject
-
-4. 리뷰를 하는 두 사람이 모두 approve하면 pull request를 생성한 사람이 merge
-
 ### Pull
 1. 로컬에서 dev 브랜치로 이동 (없으면 생성(`git branch dev`) 후 이동)  
 `git checkout dev`
@@ -48,26 +46,6 @@
 2. merge된 리모트 dev 브랜치에서 코드 내려받기  
 `git pull`
 
-## 이슈 라벨링
-- `docs` : 문서작업과 관련된 이슈
-- `feat` : 기능 개발과 관련된 이슈
-- `fix` : 버그와 관련된 이슈
-- `env` : 개발 환경 설정과 관련된 이슈
-
-## 브랜치 규칙
-ex)
-- `feat/[개발할 내용]`
-- `env`
-- `fix/[수정할 내용]`
-
-## 커밋 메세지 규칙
-- `[#이슈번호] 라벨 : 내용`
-ex)
-`[#1] feat : 추가 버튼 컴포넌트 생성 및 로직 구현`
-
-## 기타
-### branch 한 눈에 보기
-- Insights 탭 -> Network
 
 ## 참고
 [붕.호.타 위키](https://github.com/BoongHota/BoongHota/wiki/Git-&-Github)
