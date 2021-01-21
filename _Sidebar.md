@@ -1,4 +1,5 @@
 ### 🚩     
+- [MyBatis - SQL](https://github.com/EunJuOh33/MovieReview/wiki/SQL)
 - [어려웠던 점]()
 
 ### 📜 Reference    
