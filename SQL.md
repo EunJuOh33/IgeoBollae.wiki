@@ -30,3 +30,15 @@ alter table [tbl_board] add constraint [pk_board]
 primary key (bno);
 ```
 - PK 이름(pk_board)은 중요하게 사용되므로 의미를 구분할 수 있게 생성해 주는 것이 좋다.
+
+## 더미 데이터 추가
+```sql
+/* 더미 데이터 추가 */
+insert into tbl_board (bno, title, content, writer)
+values (seq_board.nextval, '테스트 제목', '테스트 내용', 'user00');
+
+/* 테이블 확인 */
+select * from tbl_board;
+```
+- bno 칼럼은 매번 새로운 값(1, 2, 3..)이 들어가야 하므로 seq.board.nextval 이용
+- regdate와 updatedate 칼럼은 기본으로 현재 시간이 들어가므로, 별도의 작업이 필요하지 않음
