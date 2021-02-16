@@ -7,7 +7,7 @@
 
 [📆 일정/계획]()     
 
-[💾 SQL](https://github.com/EunJuOh33/MovieReview/wiki/SQL)      
+[💾 SQL](https://github.com/EunJuOh33/IgeoBollae/wiki/SQL)      
 
 
 ### 📜 Reference      
