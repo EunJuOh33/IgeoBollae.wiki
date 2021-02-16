@@ -5,7 +5,7 @@
 ## 🚀 Project   
 [📋 기획](https://github.com/EunJuOh33/IgeoBollae/wiki/%EA%B8%B0%ED%9A%8D)    
 
-[📆 일정/계획]()     
+[📆 일정/계획](https://github.com/EunJuOh33/IgeoBollae/wiki/%EC%9D%BC%EC%A0%95-%EA%B3%84%ED%9A%8D)     
 
 [🔖 API 명세]()    
 
