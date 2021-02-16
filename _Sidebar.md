@@ -7,7 +7,9 @@
 
 [📆 일정/계획]()     
 
-[💾 SQL](https://github.com/EunJuOh33/IgeoBollae/wiki/SQL)      
+[🔖 API 명세]()    
+
+[💾 SQL](https://github.com/EunJuOh33/IgeoBollae/wiki/SQL)          
 
 
 ### 📜 Reference      
