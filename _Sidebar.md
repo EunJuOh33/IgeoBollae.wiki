@@ -1,5 +1,5 @@
 ## 🏠 HOME     
-[HOME]()     
+[HOME](https://github.com/EunJuOh33/IgeoBollae/wiki)     
 
 
 ## 🚀 Project   
